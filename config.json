@@ -1,0 +1,27 @@
+{
+  "name": "Alert Hook Template External Module",
+  "namespace": "AlertHook\\ExternalModule",
+  "description": "Something nice here!",
+  "authors": [
+    {
+      "name": "Chris Kadolph",
+      "email": "kadolph.christopher@marshfieldresearch.org",
+      "institution": "Marshfield Clinic Research Institute"
+    }
+  ],
+  "framework-version": 16,
+  "project-settings": [
+    {
+      "key": "api-url",
+      "name": "API Url",
+      "required": true,
+      "type": "text"
+    },
+    {
+      "key": "api-token",
+      "name": "API Token",
+      "required": true,
+      "type": "password"
+    }
+  ]
+}
